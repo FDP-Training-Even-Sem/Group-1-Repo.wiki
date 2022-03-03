@@ -1,4 +1,8 @@
-#table
+# Automatic Vending Machine
+soft drinks
+### Set of Questionnaires addressed while communicating with the client 
+
+ table. 1. Depicts questionnaires mapped with objectives, constrains and functions
 |Questionnaire|Objectives|Constrains|Functions|
 |-------------|----------|----------|---------|
 |What product is to be vended|YES|||
@@ -18,3 +22,6 @@
 |IF token (size, shape, weight, material used)||YES||
 |Dispense the number of units (if token then number of tokens to be used) ||YES||
 |In case the product is damaged, notify and discard the unit (weight sensor)|||YES|
+
+
+## Need Statement 1
