@@ -14,7 +14,7 @@ soft drinks
 |In case, if the Product is struck the same should also reflect/ notification is given with token/passcode to be refunded |||YES|
 |Size of storage container||YES||
 |DC/AC supply, ||YES||
-|Machine to fixed or portable|YES||
+|Machine to fixed or portable||YES|
 |Budget to setup the Machine||YES||
 |Multiple of or single product to be vended |YES|||
 |Method of access (Token/ passcode)|YES|||
