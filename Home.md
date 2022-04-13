@@ -51,3 +51,7 @@ The Following set of questionnaires addressed while communicating with the clien
 
 ## Need Statement
 Design fully automatic Soda vending machine is(Editing)  
+![](https://drive.google.com/file/d/1O3dX7pRU70bB-kn6b1maLTOwDqh-tTbN/view?usp=sharing)
+Concept Design 1
+
+Concept Design 2
