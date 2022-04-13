@@ -54,6 +54,7 @@ Design fully automatic Soda vending machine is(Editing)
 
 
 ## Concept Design 1 
+![](https://github.com/FDP-Training-Even-Sem/Group-1-Repo/blob/main/20220413_111628.jpg?raw=true)
 
 
 ## Concept Design 2 Link 
