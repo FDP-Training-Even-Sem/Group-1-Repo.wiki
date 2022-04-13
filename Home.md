@@ -49,8 +49,8 @@ The Following set of questionnaires addressed while communicating with the clien
 |In case the product is damaged, notify and discard the unit (weight sensor)|||YES|
 
 
-## Need Statement
-Design fully automatic Soda vending machine is(Editing)  
+## Problem Definition
+Design fully automatic Soda vending machine which which can store minimum 30 soda cans. It should not have weight more than 5 kg and its dimensions should not exceed 5 ft2   
 
 
 ## Concept Design 1 
