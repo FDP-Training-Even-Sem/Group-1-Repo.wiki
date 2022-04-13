@@ -10,7 +10,7 @@ The Following set of questionnaires addressed while communicating with the clien
 |------|---------|-------|
 |1|What product is to be vended| cutomized -Soda|
 |2|Is the Machine Fully automatic or semi automatic|Fully automatic|
-|3|What should be the weight & size of Machine|5Kg & 2x2x2 ft|
+|3|What should be the weight & size of Machine|5Kg & 2x2x1 ft|
 |4|What should be the weight, shape & dimensions of the product|300gm, Cylindrical, Diameter of 3cm|
 |5|When the product comes out their indication should be given|yes either Sound or Display|
 |6|Refill Notifications|required(User as well as the Vender)|
