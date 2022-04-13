@@ -25,7 +25,7 @@ The Following set of questionnaires addressed while communicating with the clien
 |15|IF token (size, shape, weight, material used)|Circular, Plastic,1cm diameter,5-10gm|
 |16|Dispense the number of units|1 per token|
 |17|In case the product is damaged|notify the vendor and discard the unit|
-|--------------------------------------------------------------------------|
+
 
  table.2 Depicts questionnaires mapped with objectives, constrains and functions
 |Questionnaire|Objectives|Constrains|Functions|
@@ -49,4 +49,5 @@ The Following set of questionnaires addressed while communicating with the clien
 |In case the product is damaged, notify and discard the unit (weight sensor)|||YES|
 
 
-## Need Statement 1
+## Need Statement
+Design fully automatic Soda vending machine is(Editing)  
